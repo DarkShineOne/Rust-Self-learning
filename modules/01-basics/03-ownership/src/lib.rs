@@ -2,15 +2,18 @@
 
 /// Потребляет строку, возвращает её без пробелов по краям в верхнем регистре.
 pub fn normalize_title(title: String) -> String {
-    todo!("преобразовать owned String без повторного параметра")
+    title.trim().to_uppercase()
 }
 
 /// Возвращает исходную строку и её длину в байтах.
 pub fn take_and_return(text: String) -> (String, usize) {
-    todo!("вернуть владение строкой вместе с длиной")
+    let size = text.len();
+    (text, size)
 }
 
 /// Создаёт две независимые копии заголовка.
 pub fn duplicate_title(title: String) -> (String, String) {
-    todo!("явно клонировать данные там, где нужны два владельца")
+    let copy = title.clone();
+
+    (title, copy)
 }
